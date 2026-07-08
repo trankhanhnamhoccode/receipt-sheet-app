@@ -1,0 +1,6 @@
+gradio
+gspread
+google-auth
+python-dotenv
+pydantic
+pillow

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.env
+.venv/
+venv/
+
+credentials/*.json
+
+data/outputs/*
+!data/outputs/.gitkeep
+
+models/*
+!models/README.md
+
+.DS_Store
