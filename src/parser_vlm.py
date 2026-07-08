@@ -42,7 +42,7 @@ Quy tắc:
 - "ten_cty" là tên của Địa chỉ/Cơ quan tổ chức
 - "ngay" là ngày công văn/đơn đề nghị nếu có, định dạng dd/mm/yyyy.
 - "so_cv" là nguyên văn dãy kí tự nằm sau Công văn số/ Đơn đề nghị.
-- "so_bien_nhan" là số biên nhận/số phiếu nếu có, được viết phía dưới dòng GIẤY BIÊN NHẬN, và là dãy số đằng sau mã TSA.
+- "so_bien_nhan" là số biên nhận/số phiếu nếu có, được viết phía dưới dòng GIẤY BIÊN NHẬN, và là dãy số đằng sau mã TSA. Ví dụ với TSA2607 thì "so_cv" là 2607
 - "so_luong" là số lượng.
 - "don_gia" là đơn giá, bỏ dấu chấm/phẩy tiền tệ.
 - "ck" là số tiền chuyển khoản. Nếu không rõ phương thức thanh toán nhưng có tổng tiền/thành tiền, ưu tiên điền vào "ck".
