@@ -40,6 +40,7 @@ Schema bắt buộc:
 Quy tắc:
 - Nếu không thấy trường nào thì để "" với string, hoặc null với number.
 - "ngay" là ngày công văn/đơn đề nghị nếu có, định dạng dd/mm/yyyy.
+- "so_cv" là nguyên văn dãy kí tự nằm sau Công văn số/ Đơn đề nghị.
 - "so_bien_nhan" là số biên nhận/số phiếu nếu có, được viết phía dưới dòng GIẤY BIÊN NHẬN, và là dãy số đằng sau mã TSA.
 - "so_luong" là số lượng.
 - "don_gia" là đơn giá, bỏ dấu chấm/phẩy tiền tệ.
