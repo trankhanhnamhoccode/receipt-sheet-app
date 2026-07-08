@@ -39,7 +39,7 @@ Schema bắt buộc:
 
 Quy tắc:
 - Nếu không thấy trường nào thì để "" với string, hoặc null với number.
-- "ten_cty" là nguyên văn đoạn text ở sau mục "Địa chỉ/Cơ quan tổ chức:"
+- "ten_cty" là tên của Địa chỉ/Cơ quan tổ chức
 - "ngay" là ngày công văn/đơn đề nghị nếu có, định dạng dd/mm/yyyy.
 - "so_cv" là nguyên văn dãy kí tự nằm sau Công văn số/ Đơn đề nghị.
 - "so_bien_nhan" là số biên nhận/số phiếu nếu có, được viết phía dưới dòng GIẤY BIÊN NHẬN, và là dãy số đằng sau mã TSA.
