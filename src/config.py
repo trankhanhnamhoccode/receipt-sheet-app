@@ -10,6 +10,7 @@ load_dotenv(ROOT_DIR / ".env")
 
 GOOGLE_SHEET_ID = os.getenv("GOOGLE_SHEET_ID", "").strip()
 WORKSHEET_NAME = os.getenv("WORKSHEET_NAME", "").strip()
+PARSER_MODE = os.getenv("PARSER_MODE", "").strip()
 TEMPLATE_WORKSHEET_NAME = os.getenv("TEMPLATE_WORKSHEET_NAME", "TEMPLATE").strip()
 START_ROW = int(os.getenv("START_ROW", "4"))
 
