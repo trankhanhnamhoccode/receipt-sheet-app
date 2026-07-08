@@ -102,7 +102,7 @@ def record_to_row(record: ReceiptRecord, stt: int):
         cell_value(record.noi_dung),
         cell_value(record.so_luong),
         cell_value(record.don_gia),
-        cell_value(record.tm),
+        "",  # TM luôn để trống
         cell_value(record.ck),
         cell_value(record.ghi_chu),
     ]
