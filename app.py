@@ -3,7 +3,13 @@ import traceback
 
 import gradio as gr
 
-from src.config import PARSER_MODE
+
+from src.config import (
+    PARSER_MODE,
+    GRADIO_SERVER_NAME,
+    GRADIO_SERVER_PORT,
+    GRADIO_SHARE,
+)
 if PARSER_MODE == "vlm":
     from src.parser_vlm import parse_receipt_vlm as parse_receipt
 else:
@@ -108,7 +114,9 @@ with gr.Blocks(title="Giấy biên nhận → Google Sheet") as demo:
 
 if __name__ == "__main__":
     demo.launch(
-        server_name="0.0.0.0",
-        server_port=7860,
-        share=True
+        server_name=GRADIO_SERVER_NAME,
+        server_port=GRADIO_SERVER_PORT,
+        share=GRADIO_SHARE,
+        inbrowser=not GRADIO_SHARE,
     )
+
