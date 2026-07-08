@@ -130,7 +130,7 @@ def normalize_record_dict(d: Dict[str, Any]) -> Dict[str, Any]:
         "noi_dung": d.get("noi_dung") or "",
         "so_luong": normalize_number(d.get("so_luong")),
         "don_gia": normalize_number(d.get("don_gia")),
-        "tm": "",
+        "tm": None,
         "ck": normalize_number(d.get("ck")),
         "ghi_chu": d.get("ghi_chu") or "",
     }
