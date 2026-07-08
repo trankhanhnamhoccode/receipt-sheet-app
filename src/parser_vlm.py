@@ -33,7 +33,6 @@ Schema bắt buộc:
   "noi_dung": string,
   "so_luong": number|null,
   "don_gia": number|null,
-  "tm": number|null,
   "ck": number|null,
   "ghi_chu": string
 }
@@ -41,10 +40,9 @@ Schema bắt buộc:
 Quy tắc:
 - Nếu không thấy trường nào thì để "" với string, hoặc null với number.
 - "ngay" là ngày công văn/đơn đề nghị nếu có, định dạng dd/mm/yyyy.
-- "so_bien_nhan" là số biên nhận/số phiếu nếu có.
+- "so_bien_nhan" là số biên nhận/số phiếu nếu có, được viết phía dưới dòng GIẤY BIÊN NHẬN, và là dãy số đằng sau mã TSA.
 - "so_luong" là số lượng.
 - "don_gia" là đơn giá, bỏ dấu chấm/phẩy tiền tệ.
-- "tm" là số tiền tiền mặt nếu biết rõ.
 - "ck" là số tiền chuyển khoản. Nếu không rõ phương thức thanh toán nhưng có tổng tiền/thành tiền, ưu tiên điền vào "ck".
 - "ghi_chu" để "" nếu không có cảnh báo.
 - Số tiền trả về dạng number, ví dụ 100000, không trả "100.000".
@@ -132,7 +130,7 @@ def normalize_record_dict(d: Dict[str, Any]) -> Dict[str, Any]:
         "noi_dung": d.get("noi_dung") or "",
         "so_luong": normalize_number(d.get("so_luong")),
         "don_gia": normalize_number(d.get("don_gia")),
-        "tm": normalize_number(d.get("tm")),
+        "tm": "",
         "ck": normalize_number(d.get("ck")),
         "ghi_chu": d.get("ghi_chu") or "",
     }
